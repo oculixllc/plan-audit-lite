@@ -1,7 +1,7 @@
 {
   "name": "plan-audit-lite",
   "displayName": "Oculix Plan Audit Lite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Deterministic 4-point stress-test scorecard for business plans, pitch decks, and startup proposals. Assesses claims, customer evidence, and execution risks.",
   "author": {
     "name": "Oculix",
@@ -14,6 +14,7 @@
   },
   "suggestedPrompts": [
     "Run /plan-audit-lite on my startup pitch deck to evaluate claims and customer evidence",
-    "Audit this business plan draft with /plan-audit-lite"
+    "Audit this business plan draft with /plan-audit-lite",
+    "Stress-test customer acquisition and unit economics in this proposal"
   ]
 }
