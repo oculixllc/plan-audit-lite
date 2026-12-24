@@ -1,0 +1,13 @@
+{
+  "name": "plan-audit-lite",
+  "version": "1.0.0",
+  "description": "Deterministic 4-point stress-test scorecard for business plans, pitch decks, and startup proposals.",
+  "author": {
+    "name": "Oculix LLC",
+    "url": "https://oculix.io"
+  },
+  "homepage": "https://oculix.io/skills/plan-audit/",
+  "repository": "https://github.com/oculixllc/plan-audit-lite",
+  "license": "Oculix Free",
+  "keywords": ["business-plan", "due-diligence", "pitch-deck", "startup-audit", "stress-test"]
+}
