@@ -16,6 +16,5 @@
     "Run /plan-audit-lite on my startup pitch deck to evaluate claims and customer evidence",
     "Audit this business plan draft with /plan-audit-lite",
     "Stress-test customer acquisition and unit economics in this proposal"
-  ],
-  "logo": "assets/icon.png"
+  ]
 }
