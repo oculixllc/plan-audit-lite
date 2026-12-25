@@ -1,6 +1,6 @@
 ---
 name: plan-audit-lite
-description: Free edition. Quick stress-test of a business plan, pitch or idea - lists its core claims, checks the customer evidence, and gives a proceed, fix or pass verdict with the top three risks. Use for review my plan, poke holes in this, is this idea viable. The full audit adds market, rivals, model, go-to-market, team, money, tech, scorecard and kill criteria. Command - /plan-audit-lite
+description: Free edition. Quick stress-test of a business plan, pitch or idea - lists its core claims, checks the customer evidence, and gives a proceed, fix or pass verdict with the top three risks. Use for review my plan, poke holes in this, is this idea viable. Command - /plan-audit-lite
 ---
 
 # Plan Audit (free edition)
@@ -40,11 +40,5 @@ List the plan's core claims in a table: claim, type (fact / projection / assumpt
 
 ## Verdict (free edition)
 - One of: **Proceed**, **Fix first**, **Pass**, with a confidence (low / medium / high) and one sentence why.
-- The **top 3 risks**, each tied to a load-bearing assumption from Claims.
-- **What was verified, what is the plan's claim, what is my inference** (keep the three separate).
-- **Not assessed in this edition:** market size, rivals, unit economics, go-to-market, team, money, technology and detailed risks. Say so plainly; do not guess at them.
-
-<!-- upgrade:start -->
-## About this edition
-This is the free edition of **plan-audit** by Oculix. It covers only the scope above. Not included: market sizing, rivals, model and unit economics, go-to-market, team, money scenarios, tech, risks, a 1-5 scorecard with confidence, kill criteria and a verification list.
-<!-- upgrade:end -->
+- **Top 3 execution risks**, each tied to a load-bearing assumption from Claims.
+- **Evidence audit:** What was verified vs. what is an unverified assumption.
