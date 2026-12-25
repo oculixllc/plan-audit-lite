@@ -9,5 +9,6 @@
   "homepage": "https://oculix.io/skills/plan-audit/",
   "repository": "https://github.com/oculixllc/plan-audit-lite",
   "license": "Oculix Free",
+  "icon": "icon.png",
   "keywords": ["business-plan", "due-diligence", "pitch-deck", "startup-audit", "stress-test"]
 }
