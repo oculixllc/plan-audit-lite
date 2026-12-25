@@ -1,28 +1,10 @@
 # Plan Audit (Lite Edition)
 
-> 4-point business plan and pitch deck stress-test scorecard for AI coding agents (Claude Code, Gemini CLI, Cursor, Antigravity).
+> 4-point business plan and pitch deck stress-test scorecard for AI coding agents.
 
-[![Skills CLI](https://img.shields.io/badge/skills-installable-blue)](https://skills.sh)
 [![License](https://img.shields.io/badge/license-Oculix%20Free-green)](LICENSE.md)
 
 **Plan Audit Lite** stress-tests any business plan, pitch deck, or investment proposal in a fixed, comparable sequence: claims verification, customer evidence check, proceed/fix/pass verdict, and top 3 execution risks.
-
----
-
-## Quickstart
-
-Install directly into your AI coding agent via the Agent Skills CLI:
-
-```bash
-# Install globally for all agents (Claude Code, Gemini CLI, Cursor, Codex)
-npx skills add oculixllc/plan-audit-lite -g -a '*'
-
-# Or install globally for Claude Code specifically:
-npx skills add oculixllc/plan-audit-lite -g -a claude-code
-
-# Or install to current project only:
-npx skills add oculixllc/plan-audit-lite
-```
 
 ---
 
@@ -33,6 +15,12 @@ Invoke with your agent:
 ```text
 /plan-audit-lite [paste business plan, memo, or deck text]
 ```
+
+### Safety & Permissions Contract
+
+- **100% Read-Only:** Analyzes provided document text locally within the agent session.
+- **Local & Private:** Zero external data transmission or telemetry.
+- **Objective Scorecard:** Evaluates claims against customer evidence without hallucinating market metrics.
 
 ---
 
@@ -50,7 +38,7 @@ Invoke with your agent:
 | **Kill Criteria & Go/No-Go Gates** | ❌ | ✅ | ✅ |
 | **Executive PDF Audit with Verification** | ❌ | ❌ | ✅ |
 
-👉 **Upgrade to Pro or book a certified investment audit at [oculix.io/skills/plan-audit](https://oculix.io/skills/plan-audit/)**
+Upgrade to Pro or book a certified investment audit at [oculix.io/skills/plan-audit](https://oculix.io/skills/plan-audit/).
 
 ---
 
